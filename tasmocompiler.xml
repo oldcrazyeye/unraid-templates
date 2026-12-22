@@ -14,7 +14,7 @@
   <Category>HomeAutomation: Tools:</Category>
   <WebUI>http://[IP]:[PORT:3000]</WebUI>
   <TemplateURL/>
-  <Icon>https://i.imgur.com/r0aWv9M.jpg</Icon>
+  <Icon>https://raw.githubusercontent.com/oldcrazyeye/unraid-templates/main/images/tasmocompiler-icon.jpg</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>
